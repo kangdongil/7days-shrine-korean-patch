@@ -1,6 +1,15 @@
+<div align="center">
+
 # 7 Days Shrine 한국어 패치
 
-스팀 게임 [7 Days Shrine](https://store.steampowered.com/app/3408470/)의 비공식 한국어 패치입니다. (게임 v1.0.5 지원)
+스팀 게임 **[7 Days Shrine](https://store.steampowered.com/app/3408470/)** 의 비공식 한국어 패치
+`게임 v1.0.5 지원`
+
+<img src="screenshot.png" width="600" alt="한국어 적용 화면">
+
+</div>
+
+<br>
 
 ## 다운로드
 
@@ -19,6 +28,6 @@ Steam에서 게임 우클릭 → 속성 → 설치된 파일 → **게임 파일
 ## 크레딧
 
 - 원작: Na2Ka
-- 번역/패치: noru.18
+- 번역/패치: (이름 적어주세요)
 
 비공식 팬 번역이며 비영리 목적으로 배포됩니다.
